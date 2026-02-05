@@ -1,0 +1,58 @@
+# Distributed Key-Value Store
+# Requirements and Dependencies
+#
+# IMPORTANT: This project uses only Python standard library.
+# NO external dependencies required!
+#
+# Supported Python versions:
+# - Python 3.8+
+# - Python 3.9+
+# - Python 3.10+
+# - Python 3.11+
+# - Python 3.12+
+
+# Standard library modules used (no installation needed):
+# - socket          - TCP networking
+# - json            - Data serialization
+# - threading       - Concurrent operations
+# - os              - File operations
+# - sys             - System operations
+# - time            - Timing and delays
+# - logging         - Logging support
+# - pathlib         - Path handling
+# - collections     - OrderedDict
+# - dataclasses     - Data classes
+# - typing          - Type hints
+# - enum            - Enumerations
+# - hashlib         - Hashing
+# - datetime        - Date/time operations
+# - queue           - Thread queues
+# - random          - Random operations
+# - subprocess      - Process management
+# - unittest        - Testing framework
+
+# For development/testing (optional):
+# pytest>=7.0.0           # Advanced testing framework (optional)
+# pytest-cov>=3.0.0       # Code coverage (optional)
+# black>=22.0.0           # Code formatter (optional)
+# flake8>=4.0.0           # Linter (optional)
+# mypy>=0.950             # Type checker (optional)
+
+# Installation:
+# 1. Ensure Python 3.8+ is installed
+# 2. No pip install needed - uses standard library only!
+# 3. Optional: Create virtual environment
+#    python -m venv venv
+#    source venv/bin/activate  # Linux/Mac
+#    venv\Scripts\activate      # Windows
+
+# Running the application:
+# python distributed_kv_server.py node1 9999
+# python test_distributed_kv.py
+# python benchmark_distributed_kv.py
+
+# Development only (optional):
+# pip install pytest pytest-cov black flake8 mypy
+
+# No external runtime dependencies!
+# All code uses Python standard library for maximum portability and simplicity.
